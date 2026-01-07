@@ -1,0 +1,7 @@
+{
+  "name": "Magic English Academy",
+  "description": "An interactive English learning platform for elementary school children (Grades 1-5), featuring reading, writing, and AI-powered speaking exercises to reach KET/A2+ levels.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
